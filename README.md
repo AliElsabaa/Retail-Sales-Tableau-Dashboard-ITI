@@ -78,6 +78,8 @@ Understanding customer behavior and purchasing patterns.
 
 ## 👤 Author
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Elsabaa-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ali-elsabaa/)
+
 **Ali Elsabaa**
 📌 ITI Graduate — Power BI Development Track
 🔗 [Tableau Public Profile](https://public.tableau.com/app/profile/ali.elsabaa)
